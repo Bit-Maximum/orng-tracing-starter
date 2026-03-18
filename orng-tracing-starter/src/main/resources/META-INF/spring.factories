@@ -1,0 +1,2 @@
+org.springframework.boot.env.EnvironmentPostProcessor=\
+  plugin.orng.tracing.logging.TracingLoggingEnvironmentPostProcessor
